@@ -1,27 +1,37 @@
-function addRecommendation() {
-  // Get the message of the new recommendation
-  let recommendation = document.getElementById("new_recommendation");
-  // If the user has left a recommendation, display a pop-up
-  if (recommendation.value != null && recommendation.value.trim() != "") {
-    console.log("New recommendation added");
-    //Call showPopup here
-    showPopup(true);
-    // Create a new 'recommendation' element and set it's value to the user's message
-    var element = document.createElement("div");
-    element.setAttribute("class","recommendation");
-    element.innerHTML = "\<span\>&#8220;\</span\>" + recommendation.value + "\<span\>&#8221;\</span\>";
-    // Add this element to the end of the list of recommendations
-    document.getElementById("all_recommendations").appendChild(element); 
-    
-    // Reset the value of the textarea
-    recommendation.value = "";
+const root = document.documentElement;
+const themeBtn = document.getElementById('theme-toggle');
+const copyBtn = document.getElementById('copy-email');
+
+function setTheme(theme) {
+  root.dataset.theme = theme;
+  if (themeBtn) {
+    themeBtn.textContent = theme === 'dark' ? 'light' : 'dark';
   }
 }
 
-function showPopup(bool) {
-  if (bool) {
-    document.getElementById('popup').style.visibility = 'visible'
-  } else {
-    document.getElementById('popup').style.visibility = 'hidden'
-  }
+const savedTheme = localStorage.getItem('theme') || 'dark';
+setTheme(savedTheme);
+
+if (themeBtn) {
+  themeBtn.addEventListener('click', () => {
+    const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
+    localStorage.setItem('theme', next);
+    setTheme(next);
+  });
+}
+
+if (copyBtn) {
+  copyBtn.addEventListener('click', async () => {
+    const email = copyBtn.dataset.email;
+    if (!email) return;
+    try {
+      await navigator.clipboard.writeText(email);
+      copyBtn.textContent = 'copied!';
+      setTimeout(() => {
+        copyBtn.textContent = 'copy email';
+      }, 1600);
+    } catch {
+      copyBtn.textContent = 'error';
+    }
+  });
 }

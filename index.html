@@ -1,175 +1,221 @@
-<!DOCTYPE html>
-<html>
-  <head>
-    <title>Azreal Be - Portfolio</title>
-    <link rel="stylesheet" href="./style.css"/>
-    <script src="./script.js"></script>
-  </head>
-  <body>
-    <!-- Navigation Bar -->
-    <nav>
-      <div id="home">
-        <div class="profile_name">
-          Azreal Be
-          <div class="contact_info">
-            <img src="html_finalprojimages/envelope.png" alt="https://icons8.com/icon/124377/circled-envelope"/>
-          azrealbe@jeemail.com
-        </div>
-        <div style="clear:both;"></div>
-        <div class="contact_info">
-          <img src="html_finalprojimages/phone.png" alt="https://icons8.com/icon/124377/circled-envelope"/>
-          +1234567890
+<!doctype html>
+<html lang="en" data-theme="dark">
 
-        </div>
-        </div>
-        <div class="topdiv">
-          <a class="topmenu" href="#about-me">About Me</a>
-          <a class="topmenu" href="#skills">Skills</a>
-          <a class="topmenu" href="#projects">Projects</a>
-          <a class="topmenu" href="#recommendations">Recommendations</a>
-        </div>
-      </div>    
-    </nav>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Isreal Anakin Beckles — Full-Stack Developer from Trinidad and Tobago building real-time web applications."
+  />
+  <title>Anakin Beckles — Developer</title>
+  <link
+    rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23111010'/><text x='16' y='21.5' text-anchor='middle' fill='%23e5e5e5' font-family='monospace' font-size='15' font-weight='600'>ab</text></svg>"
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
 
-    <!-- About Me -->
-    <section id="about-me" class="container">
-      <div>
-        <img src="https://i.imgur.com/o9xxPzi.jpeg" class="profile_image"/>
+<body>
+  <main class="container">
+    <section class="intro">
+      <div class="top-row">
+        <div>
+          <h1>Anakin Beckles</h1>
+          <p class="subtitle">Full-Stack Developer · Trinidad and Tobago</p>
+        </div>
+        <button
+          type="button"
+          id="theme-toggle"
+          class="theme-btn"
+          aria-label="Toggle light and dark theme"
+          title="Switch theme"
+        >
+          light
+        </button>
       </div>
 
-      <div>
-          <h1>
-            Hi, I'm Azreal Be! <img src="https://emojiisland.com/cdn/shop/products/Victory_Hand_Emoji_Icon_ios10_large.png?v=1571606113" width="60px"/>
-          </h1>
+      <div class="prose">
+        <p>
+          Hey there — my full name is Isreal Anakin Beckles, and I'm a 21-year-old developer from the
+          Caribbean island nation of Trinidad and Tobago. My love for web development stemmed from a
+          love for creativity and wanting to bring ideas in my imagination to life through building.
+        </p>
+        <p>
+          To be honest, I never thought I'd make it this far. I faced trials that set me back at
+          times and made me question where I was headed—but that's part of being human. In the end,
+          I kept choosing web development because there is always something new to learn and never a
+          ceiling on how much you can grow.
+        </p>
+        <p>
+          Along the way, I've shared similar hardships with other talented builders who inspired me
+          to keep pushing through structured courses, self-directed study, and hands-on practice. Today,
+          I build applications for everyday use that I can keep growing and genuinely take pride in,
+          with the goal of creating things that help others while doing what I enjoy every day.
+        </p>
+      </div>
+
+      <nav class="links" aria-label="Quick links">
+        <a href="https://github.com/leoyukin" target="_blank" rel="noreferrer">github ↗</a>
+        <a href="./resume.pdf" target="_blank" rel="noreferrer">resume ↗</a>
+        <a href="mailto:becklesanakin@gmail.com">email</a>
+        <button type="button" id="copy-email" class="inline-btn" data-email="becklesanakin@gmail.com">
+          copy email
+        </button>
+      </nav>
+    </section>
+
+    <section class="section" id="work">
+      <h2>Work</h2>
+
+      <article class="work-item">
+        <div class="work-header">
+          <h3>
+            <a href="https://github.com/leoyukin/Loyana" target="_blank" rel="noreferrer">Loyana ↗</a>
+          </h3>
+          <span class="meta">v1.2 · live in production</span>
+        </div>
+
+        <img
+          src="./images/watch-together.jpg"
+          alt="Loyana Watch Together room stage"
+          class="work-shot"
+          onerror="this.style.display='none'"
+        />
+
+        <div class="prose">
           <p>
-            This is gonna be my first porfolio page created, So far I've enjoyed the 
-            context, knowledge, and guidance this course has provided on my journey of
-            becoming a full stack developer.
+            This project started from wanting to share a room that feels like a real living space
+            with someone—a home you wouldn't want to leave, knowing the other person behind the
+            screen is right there sharing it with you. A space to stream what entertains you, listen
+            to your favorite music together, and customize the themes and room backgrounds to fit
+            your own atmosphere.
           </p>
-      </div>
-    </section>
-              
-    <!-- Skills -->
-    <section id="skills">
-      <h2>Skills</h2>
-      <div style="clear:both;"></div>
-
-      <div class="all_skills">
-        <div class="skill">
-          <img src="html_finalprojimages/html5.png"/>
-          <h6>HTML</h6>
-          <p>2 years experience</p>
-        </div>  
-
-        <div class="skill">
-          <img src="html_finalprojimages/js.jpeg"/>
-          <h6>JavaScript</h6>
-          <p>3 years experience</p>
-        </div>  
-
-        <div class="skill">
-            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/CSS3_logo_and_wordmark.svg/250px-CSS3_logo_and_wordmark.svg.png"/>
-            <h6>CSS</h6>
-            <p>2 years experience
+          <p>
+            At its core, Loyana brings together P2P voice chat, synchronized YouTube Watch Together,
+            an on-demand Neko virtual browser where both people can pass and take control, live
+            streaming over WebRTC or 1080p60 OBS broadcasts via MediaMTX (WHIP/WHEP), and a shared
+            room jukebox when you just want background music.
+          </p>
+          <p>
+            Early on, one of my biggest struggles was self-hosting from an old laptop on a home
+            network locked behind ISP CGNAT. Working on a tight budget, I dug into networking
+            workarounds and got Neko and MediaMTX reachable over IPv6—before eventually migrating
+            the whole stack onto a Linux VPS behind Caddy HTTPS so visitors wouldn't be limited by
+            IPv6 support. Along the way, I also tracked down Chrome GPU blackscreens caused by CSS
+            minification over cross-origin iframes, mobile scaling quirks, Watch Together sync across
+            drifted clocks without double-skipping, and safe single-container Docker locking.
+          </p>
         </div>
 
-        <div class="skill">
-            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Python-logo-notext.svg/1280px-Python-logo-notext.svg.png"/>
-            <h6>Python</h6>
-            <p>1 year experience</p>
-        </div>
+        <p class="stack-line">
+          React · Node.js · Express · Socket.IO · WebRTC · MediaMTX · PostgreSQL · Docker · Ubuntu
+        </p>
 
-        <div class="skill">
-            <img src="https://upload.wikimedia.org/wikipedia/en/thumb/3/30/Java_programming_language_logo.svg/960px-Java_programming_language_logo.svg.png"/>
-            <h6>Java</h6>
-            <p>3 years experience</p>
+        <div class="details-group">
+          <details>
+            <summary>under the hood: synced playback &amp; race conditions</summary>
+            <p>
+              Derived timestamps lazily from <code>(positionSec, updatedAt)</code> snapshots instead
+              of drifting timers, measured elapsed time against each client's local
+              <code>receivedAt</code> clock, debounced YouTube <code>PAUSED</code> events by 380ms
+              during timeline scrubs, and made <code>ended</code> events idempotent via
+              <code>itemId</code> checks.
+            </p>
+          </details>
+          <details>
+            <summary>under the hood: single-container Docker leasing on Linux</summary>
+            <p>
+              Paired a single-room lease with a Promise-chain mutex (swallowing tail rejections so
+              failed runs never poison the queue) and HTTP readiness polling to beat Linux
+              <code>docker-proxy</code> accepting TCP connections before Neko finished booting.
+            </p>
+          </details>
         </div>
+      </article>
 
-
-      </div>
-    </section>
-          
-    <!-- Projects -->
-    <section class="projects" id="projects">
-      <h2>
-        Projects
-      </h2>
-      <div style="clear:both;"></div>
-
-        <div id="projects-container" class="projects-container">
-          <div class="project-card">
-            <h3>Interest Calculator</h3>
-            <ul>
-              <li>Developed a calculator based on the selected interest, years, and amount</li>
-            </ul>
-          </div>
-          <hr>
-          <div class="project-card">
-            <h3>Guess the word game</h3>
-            <ul>
-              <li>Developed a word guessing game with over 1000 words to guess from</li>
-            </ul>
-          </div>
-          <hr>
-          <div class="project-card">
-            <h3>Password Generator</h3>
-            <ul>
-              <li>Developed a small script project that generates and recommends strong passwords</li>
-            </ul>
-          </div>
-    </div>
-    </section>
-    <div style="clear:both;"></div>
-
-    <!-- Recommendations -->
-    <section id="recommendations">
-      <h2>Recommendations</h2>
-      <div style="clear:both;"></div>
-      <div class="all_recommendations" id="all_recommendations">
-        <div class="recommendation">
-          <span>&#8220;</span>
-          I had the pleasure of collaborating with Azreal Be on several projects. His strong work ethic, adaptability, and passion for learning new technologies made him a valuable and reliable team member.
-          <span>&#8221;</span>
+      <article class="work-item">
+        <div class="work-header">
+          <h3>Symphony</h3>
+          <span class="meta">in progress</span>
         </div>
-        <div class="recommendation">
-          <span>&#8220;</span>
-          Azreal Be is a dedicated and highly capable developer who brings creativity and structure to every task. His communication skills and technical understanding made teamwork smooth and highly productive.
-          <span>&#8221;</span>
+        <div class="prose">
+          <p>
+            A personal Spotify-inspired music streaming platform built to explore HTTP
+            <code>206</code> Range audio delivery, Web Audio EQ presets, SQL listening analytics,
+            and a Rich Presence API bridge that shares live song activity directly into Loyana.
+          </p>
         </div>
-        <div class="recommendation">
-          <span>&#8220;</span>
-          Working with Azreal Be was an outstanding experience. His problem-solving skills, attention to detail, and ability to deliver clean, efficient code consistently exceeded expectations throughout our collaboration on multiple projects.
-          <span>&#8221;</span>
-        </div>
+        <p class="stack-line">React · Node.js · PostgreSQL · Web Audio API</p>
+      </article>
+
+      <div class="earlier-work">
+        <p class="meta-heading">Earlier foundation builds</p>
+        <ul class="plain-list">
+          <li>
+            <a href="https://github.com/leoyukin/AuthApi" target="_blank" rel="noreferrer">AuthApi ↗</a>
+            <span>— session &amp; password authentication in Node.js and Express</span>
+          </li>
+          <li>
+            <a href="https://github.com/leoyukin/sqlite3_rest_api" target="_blank" rel="noreferrer">sqlite3_rest_api ↗</a>
+            <span>— REST CRUD endpoints and relational queries with SQLite</span>
+          </li>
+          <li>
+            <a href="https://github.com/leoyukin/Weather-App" target="_blank" rel="noreferrer">Weather-App ↗</a>
+            <span>— async API integration in vanilla JavaScript, HTML, and CSS</span>
+          </li>
+        </ul>
       </div>
     </section>
 
-    <!-- Recommendation Form -->
-    <section id="contact">
-      <div class="flex_center">
-        <fieldset>
-          <legend class="introduction">Leave a Recommendation</legend>          
-          <input type="text" placeholder="Name (Optional)"> <br/>
-          <textarea id="new_recommendation" cols="500" rows="10" placeholder="Message"></textarea>
-          <div class="flex_center">
-            <button id="recommend_btn" onclick="addRecommendation()">Submit</button>
-          </div>
-        </fieldset>
+    <section class="section" id="stack">
+      <h2>Tools &amp; Stack</h2>
+      <div class="stack-rows">
+        <div><span class="label">Frontend</span><span>React, Vite, JavaScript, HTML, CSS, Web Audio API, PWA</span></div>
+        <div><span class="label">Backend</span><span>Node.js, Express, Socket.IO, REST APIs, Knex.js, bcrypt</span></div>
+        <div><span class="label">Data &amp; Media</span><span>PostgreSQL, SQLite, SQL, WebRTC, MediaMTX, yt-dlp</span></div>
+        <div><span class="label">Ops &amp; Testing</span><span>Ubuntu Linux, Docker, Caddy, systemd, ufw, Vitest, Git</span></div>
       </div>
     </section>
 
-    <div class="iconbutton">
-      <a href="#home">
-        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="white" width="63px">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M15 11.25l-3-3m0 0l-3 3m3-3v7.5M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
-          </svg>          
-      </a>
-    </div>
+    <section class="section" id="certs">
+      <h2>Certifications</h2>
+      <ul class="plain-list">
+        <li>
+          <a href="https://coursera.org/verify/VHVRSZPT5U5K" target="_blank" rel="noreferrer">Introduction to Software Engineering ↗</a>
+          <span>— IBM</span>
+        </li>
+        <li>
+          <a href="https://coursera.org/verify/BSA1PAC2R56K" target="_blank" rel="noreferrer">Introduction to Cloud Computing ↗</a>
+          <span>— IBM</span>
+        </li>
+        <li>
+          <a href="https://coursera.org/verify/RY2XPCJDUD80" target="_blank" rel="noreferrer">Introduction to HTML, CSS, &amp; JavaScript ↗</a>
+          <span>— IBM</span>
+        </li>
+        <li>
+          <a href="https://coursera.org/verify/I8UYMDP5H83W" target="_blank" rel="noreferrer">Getting Started with Git and GitHub ↗</a>
+          <span>— IBM</span>
+        </li>
+        <li>
+          <a href="https://coursera.org/verify/W6U674ZS1U30" target="_blank" rel="noreferrer">Programming for Everybody (Python) ↗</a>
+          <span>— University of Michigan</span>
+        </li>
+      </ul>
+    </section>
 
-    <div class="popup" id="popup" class="flex_center">
-      <img src="html_finalprojimages/checkmark--outline.svg"/>
-      <h3>Thanks for the Feedback!</h3>
-      <button onclick="showPopup(false)">Ok</button>
-    </div>
-  </body>
+    <footer class="footer">
+      <span>Isreal Anakin Beckles</span>
+      <span>becklesanakin@gmail.com</span>
+    </footer>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+
 </html>
