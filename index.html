@@ -1,216 +1,256 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description"
-    content="Isreal Anakin Beckles — Full-Stack Developer from Trinidad and Tobago building real-time web applications." />
-  <title>Anakin Beckles — Developer</title>
-  <link rel="icon"
-    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23111010'/><text x='16' y='21.5' text-anchor='middle' fill='%23e5e5e5' font-family='monospace' font-size='15' font-weight='600'>ab</text></svg>" />
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta
+    name="description"
+    content="Isreal Anakin Beckles — Full-Stack Developer from Trinidad and Tobago building real-time web applications."
+  />
+  <title>Anakin Beckles — Full-Stack Developer</title>
+  <link
+    rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23101010'/><text x='16' y='21.5' text-anchor='middle' fill='%23f0f0f0' font-family='monospace' font-size='15' font-weight='600'>ab</text></svg>"
+  />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
-    rel="stylesheet" />
+    rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;550;600&display=swap"
+  />
   <link rel="stylesheet" href="./style.css" />
+  <script>
+    if (localStorage.getItem('theme') === 'light') {
+      document.documentElement.classList.add('light');
+    }
+  </script>
 </head>
 
 <body>
-  <main class="container">
-    <section class="intro">
-      <div class="top-row">
-        <div>
-          <h1>Anakin Beckles</h1>
-          <p class="subtitle">Full-Stack Developer · Trinidad and Tobago</p>
-        </div>
-        <button type="button" id="theme-toggle" class="theme-btn" aria-label="Toggle light and dark theme"
-          title="Switch theme">
-          light
+  <main>
+    <header>
+      <div class="row">
+        <h1>Anakin Beckles</h1>
+        <button type="button" id="theme" aria-label="Switch color theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5" />
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z" />
+          </svg>
+          <span>light</span>
         </button>
       </div>
 
-      <div class="prose">
-        <p>
-          Hey there — my full name is Isreal Anakin Beckles, and I'm a 21-year-old developer from the
-          Caribbean island nation of Trinidad and Tobago. My love for web development stemmed from a
-          love for creativity and wanting to bring ideas in my imagination to life through building.
-        </p>
-        <p>
-          To be honest, I never thought I'd make it this far. I faced trials that set me back at
-          times and made me question where I was headed—but that's part of being human. In the end,
-          I kept choosing web development because there is always something new to learn and never a
-          ceiling on how much you can grow.
-        </p>
-        <p>
-          Along the way, I've shared similar hardships with other talented builders who inspired me
-          to keep pushing through structured courses, self-directed study, and hands-on practice. Today,
-          I build applications for everyday use that I can keep growing and genuinely take pride in,
-          with the goal of creating things that help others while doing what I enjoy every day.
-        </p>
-      </div>
+      <p class="role">Full-Stack Developer · Trinidad and Tobago</p>
+      <div class="status mono">Open to remote roles · UTC−4</div>
 
-      <nav class="links" aria-label="Quick links">
+      <p class="intro">
+        Hey, I’m Anakin. I build web apps for people who want to spend time together online.
+        Lately, I’ve been working on shared browsers, live streaming, and keeping media players in
+        sync.
+      </p>
+
+      <details>
+        <summary>More about me</summary>
+        <p>
+          My full name is Isreal Anakin Beckles, and I’m a developer from the Caribbean island
+          nation of Trinidad and Tobago. I got into web development out of a love for creativity and
+          wanting to turn ideas in my head into real, working software.
+        </p>
+        <p>
+          I learn best by building things slightly beyond my reach—combining structured courses,
+          feedback from other builders, and hands-on debugging until every layer clicks. One of my
+          favorite lessons started on an old laptop behind home CGNAT, taking me from IPv6
+          workarounds all the way to running my own Linux server. Today, I focus on building
+          everyday tools I can keep growing, take real pride in, and use to help others.
+        </p>
+      </details>
+
+      <nav aria-label="Quick links">
         <a href="https://github.com/leoyukin" target="_blank" rel="noreferrer">github ↗</a>
-        <a href="./Resume.pdf" target="_blank" rel="noreferrer">resume ↗</a>
-        <a href="mailto:becklesanakin@gmail.com">email</a>
-        <button type="button" id="copy-email" class="inline-btn" data-email="becklesanakin@gmail.com">
-          copy email
+        <a href="./resume.pdf" target="_blank" rel="noreferrer">resume ↗</a>
+        <a href="mailto:becklesanakin@gmail.com">email ↗</a>
+        <button type="button" id="copy" aria-live="polite" data-email="becklesanakin@gmail.com">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="8" y="8" width="12" height="13" rx="2" />
+            <path d="M5 16H4V4h11v1" />
+          </svg>
+          <span>copy email</span>
         </button>
       </nav>
-    </section>
+    </header>
 
-    <section class="section" id="work">
+    <section id="work">
       <h2>Work</h2>
 
-      <article class="work-item">
-        <div class="work-header">
+      <article>
+        <div class="row">
           <h3>
             <a href="https://github.com/leoyukin/Loyana" target="_blank" rel="noreferrer">Loyana ↗</a>
           </h3>
-          <span class="meta">v1.2 · live in production</span>
+          <small>v1.2 · live in production</small>
         </div>
 
-        <img src="./images/watch-together.jpg" alt="Loyana Watch Together room stage" class="work-shot"
-          onerror="this.style.display='none'" />
+        <button type="button" id="zoom" aria-label="Enlarge Loyana screenshot">
+          <img
+            src="./images/watch-together.jpg"
+            alt="Loyana’s shared viewing room with synchronized video, chat, and playback controls"
+          />
+        </button>
 
-        <div class="prose">
-          <p>
-            This project started from wanting to share a room that feels like a real living space
-            with someone—a home you wouldn't want to leave, knowing the other person behind the
-            screen is right there sharing it with you. A space to stream what entertains you, listen
-            to your favorite music together, and customize the themes and room backgrounds to fit
-            your own atmosphere.
-          </p>
-          <p>
-            At its core, Loyana brings together P2P voice chat, synchronized YouTube Watch Together,
-            an on-demand Neko virtual browser where both people can pass and take control, live
-            streaming over WebRTC or 1080p60 OBS broadcasts via MediaMTX (WHIP/WHEP), and a shared
-            room jukebox when you just want background music.
-          </p>
-          <p>
-            Early on, one of my biggest struggles was self-hosting from an old laptop on a home
-            network locked behind ISP CGNAT. Working on a tight budget, I dug into networking
-            workarounds and got Neko and MediaMTX reachable over IPv6—before eventually migrating
-            the whole stack onto a Linux VPS behind Caddy HTTPS so visitors wouldn't be limited by
-            IPv6 support. Along the way, I also tracked down Chrome GPU blackscreens caused by CSS
-            minification over cross-origin iframes, mobile scaling quirks, Watch Together sync across
-            drifted clocks without double-skipping, and safe single-container Docker locking.
-          </p>
-        </div>
+        <p>
+          I built Loyana so two people could feel like they’re sharing the same living room—watching
+          videos together, passing control of a virtual browser back and forth, or putting on
+          background music and talking in a space they can customize to fit their own atmosphere.
+        </p>
 
-        <p class="stack-line">
+        <h4>What you can do together</h4>
+        <ul>
+          <li>Watch YouTube in sync and queue songs in a shared jukebox.</li>
+          <li>Take turns controlling a virtual browser while talking over P2P voice chat.</li>
+          <li>Stream directly over WebRTC or broadcast at 1080p60 from OBS via WHIP/WHEP.</li>
+        </ul>
+
+        <h4>Under the hood</h4>
+        <details>
+          <summary>Keeping playback in sync</summary>
+          <p>
+            Two viewers can have different system clocks. Each client tracks elapsed time from its
+            own local timestamp when receiving a playback snapshot, debounces YouTube pause events
+            during timeline scrubs, and verifies the active item ID before advancing the queue so
+            two viewers finishing the same video can’t skip the next one.
+          </p>
+        </details>
+        <details>
+          <summary>Sharing one Docker container safely</summary>
+          <p>
+            The virtual browser runs in a single Docker container on a 4 GB VPS. I paired a
+            single-room lease with a Promise-chain mutex and HTTP readiness polling (since Linux’s
+            <code>docker-proxy</code> accepts raw TCP connections before the container’s HTTP server
+            finishes booting).
+          </p>
+        </details>
+        <details>
+          <summary>Moving from an old laptop to a Linux VPS &amp; fixing Chrome blackscreens</summary>
+          <p>
+            My ISP used carrier-grade NAT, which blocked incoming connections at home. I first got
+            Neko and MediaMTX reachable over IPv6 on a budget, then migrated the stack to an Ubuntu
+            VPS behind Caddy HTTPS for universal IPv4/IPv6 access—and tracked down a production
+            Chrome GPU blackscreen caused by CSS minification stripping unprefixed
+            <code>backdrop-filter: none</code> over cross-origin video iframes.
+          </p>
+        </details>
+
+        <p class="mono stack">
           React · Node.js · Express · Socket.IO · WebRTC · MediaMTX · PostgreSQL · Docker · Ubuntu
         </p>
 
-        <div class="details-group">
-          <details>
-            <summary>under the hood: synced playback &amp; race conditions</summary>
-            <p>
-              Derived timestamps lazily from <code>(positionSec, updatedAt)</code> snapshots instead
-              of drifting timers, measured elapsed time against each client's local
-              <code>receivedAt</code> clock, debounced YouTube <code>PAUSED</code> events by 380ms
-              during timeline scrubs, and made <code>ended</code> events idempotent via
-              <code>itemId</code> checks.
-            </p>
-          </details>
-          <details>
-            <summary>under the hood: single-container Docker leasing on Linux</summary>
-            <p>
-              Paired a single-room lease with a Promise-chain mutex (swallowing tail rejections so
-              failed runs never poison the queue) and HTTP readiness polling to beat Linux
-              <code>docker-proxy</code> accepting TCP connections before Neko finished booting.
-            </p>
-          </details>
-        </div>
+        <nav aria-label="Loyana links">
+          <a href="https://github.com/leoyukin/Loyana" target="_blank" rel="noreferrer">source code ↗</a>
+          <a href="./images/watch-together.jpg" target="_blank" rel="noreferrer">full screenshot ↗</a>
+        </nav>
       </article>
 
-      <article class="work-item">
-        <div class="work-header">
+      <article>
+        <div class="row">
           <h3>Symphony</h3>
-          <span class="meta">in progress</span>
+          <small>in progress</small>
         </div>
-        <div class="prose">
-          <p>
-            A personal Spotify-inspired music streaming platform built to explore HTTP
-            <code>206</code> Range audio delivery, Web Audio EQ presets, SQL listening analytics,
-            and a Rich Presence API bridge that shares live song activity directly into Loyana.
-          </p>
-        </div>
-        <p class="stack-line">React · Node.js · PostgreSQL · Web Audio API</p>
+        <p>
+          A personal music streaming player that shares what I’m listening to live inside Loyana.
+          I’m building it to explore HTTP <code>206</code> range-request audio streaming, Web Audio
+          equalizer presets, and listening analytics in SQL.
+        </p>
+
+        <figure>
+          <div class="player">
+            <div class="cover" aria-hidden="true"></div>
+            <div class="song">
+              <small>Symphony / now playing</small>
+              <strong>Evening Tide</strong>
+              <div class="bar"></div>
+              <div class="row">
+                <small>1:24</small>
+                <small>3:53</small>
+              </div>
+            </div>
+          </div>
+          <figcaption>Player concept · work in progress</figcaption>
+        </figure>
+
+        <p class="stack mono">React · Node.js · PostgreSQL · Web Audio API</p>
       </article>
 
-      <div class="earlier-work">
-        <p class="meta-heading">Earlier foundation builds</p>
-        <ul class="plain-list">
-          <li>
-            <a href="https://github.com/leoyukin/AuthApi" target="_blank" rel="noreferrer">AuthApi ↗</a>
-            <span>— session &amp; password authentication in Node.js and Express</span>
-          </li>
-          <li>
-            <a href="https://github.com/leoyukin/sqlite3_rest_api" target="_blank" rel="noreferrer">sqlite3_rest_api
-              ↗</a>
-            <span>— REST CRUD endpoints and relational queries with SQLite</span>
-          </li>
-          <li>
-            <a href="https://github.com/leoyukin/Weather-App" target="_blank" rel="noreferrer">Weather-App ↗</a>
-            <span>— async API integration in vanilla JavaScript, HTML, and CSS</span>
-          </li>
-        </ul>
-      </div>
+      <article>
+        <h3>Earlier projects</h3>
+        <h4>
+          <a href="https://github.com/leoyukin/AuthApi" target="_blank" rel="noreferrer">AuthApi ↗</a>
+        </h4>
+        <p>Session and password authentication fundamentals in Node.js and Express.</p>
+
+        <h4>
+          <a href="https://github.com/leoyukin/sqlite3_rest_api" target="_blank" rel="noreferrer">SQLite REST API ↗</a>
+        </h4>
+        <p>CRUD endpoints and relational queries backed by SQLite.</p>
+
+        <h4>
+          <a href="https://github.com/leoyukin/Weather-App" target="_blank" rel="noreferrer">Weather App ↗</a>
+        </h4>
+        <p>Asynchronous third-party API requests and DOM updates in vanilla JavaScript.</p>
+      </article>
     </section>
 
-    <section class="section" id="stack">
+    <section id="stack">
       <h2>Tools &amp; Stack</h2>
-      <div class="stack-rows">
-        <div><span class="label">Frontend</span><span>React, Vite, JavaScript, HTML, CSS, Web Audio API, PWA</span>
-        </div>
-        <div><span class="label">Backend</span><span>Node.js, Express, Socket.IO, REST APIs, Knex.js, bcrypt</span>
-        </div>
-        <div><span class="label">Data &amp; Media</span><span>PostgreSQL, SQLite, SQL, WebRTC, MediaMTX, yt-dlp</span>
-        </div>
-        <div><span class="label">Ops &amp; Testing</span><span>Ubuntu Linux, Docker, Caddy, systemd, ufw, Vitest,
-            Git</span></div>
-      </div>
+      <dl>
+        <dt>Frontend</dt>
+        <dd>React, Vite, JavaScript, HTML, CSS, Web Audio API, PWA</dd>
+
+        <dt>Backend</dt>
+        <dd>Node.js, Express, Socket.IO, REST APIs, Knex.js, bcrypt</dd>
+
+        <dt>Data &amp; media</dt>
+        <dd>PostgreSQL, SQLite, SQL, WebRTC, MediaMTX, yt-dlp</dd>
+
+        <dt>Ops &amp; testing</dt>
+        <dd>Ubuntu, Docker, Caddy, systemd, ufw, Vitest, Supertest, Git</dd>
+      </dl>
     </section>
 
-    <section class="section" id="certs">
+    <section id="certifications">
       <h2>Certifications</h2>
-      <ul class="plain-list">
+      <ul>
         <li>
-          <a href="https://coursera.org/verify/VHVRSZPT5U5K" target="_blank" rel="noreferrer">Introduction to Software
-            Engineering ↗</a>
-          <span>— IBM</span>
+          <a href="https://coursera.org/verify/VHVRSZPT5U5K" target="_blank" rel="noreferrer">Introduction to Software Engineering ↗</a> · IBM
         </li>
         <li>
-          <a href="https://coursera.org/verify/BSA1PAC2R56K" target="_blank" rel="noreferrer">Introduction to Cloud
-            Computing ↗</a>
-          <span>— IBM</span>
+          <a href="https://coursera.org/verify/BSA1PAC2R56K" target="_blank" rel="noreferrer">Introduction to Cloud Computing ↗</a> · IBM
         </li>
         <li>
-          <a href="https://coursera.org/verify/RY2XPCJDUD80" target="_blank" rel="noreferrer">Introduction to HTML, CSS,
-            &amp; JavaScript ↗</a>
-          <span>— IBM</span>
+          <a href="https://coursera.org/verify/RY2XPCJDUD80" target="_blank" rel="noreferrer">Introduction to HTML, CSS, &amp; JavaScript ↗</a> · IBM
         </li>
         <li>
-          <a href="https://coursera.org/verify/I8UYMDP5H83W" target="_blank" rel="noreferrer">Getting Started with Git
-            and GitHub ↗</a>
-          <span>— IBM</span>
+          <a href="https://coursera.org/verify/I8UYMDP5H83W" target="_blank" rel="noreferrer">Getting Started with Git and GitHub ↗</a> · IBM
         </li>
         <li>
-          <a href="https://coursera.org/verify/W6U674ZS1U30" target="_blank" rel="noreferrer">Programming for Everybody
-            (Python) ↗</a>
-          <span>— University of Michigan</span>
+          <a href="https://coursera.org/verify/W6U674ZS1U30" target="_blank" rel="noreferrer">Programming for Everybody (Python) ↗</a> · University of Michigan
         </li>
       </ul>
     </section>
 
-    <footer class="footer">
+    <footer class="row">
       <span>Isreal Anakin Beckles</span>
-      <span>becklesanakin@gmail.com</span>
+      <a href="mailto:becklesanakin@gmail.com">becklesanakin@gmail.com</a>
     </footer>
   </main>
+
+  <dialog aria-label="Loyana screenshot preview">
+    <button type="button" id="close-dialog">close</button>
+    <img alt="Loyana Watch Together room enlarged preview" />
+  </dialog>
 
   <script src="./script.js"></script>
 </body>

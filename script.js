@@ -1,37 +1,55 @@
 const root = document.documentElement;
-const themeBtn = document.getElementById('theme-toggle');
-const copyBtn = document.getElementById('copy-email');
+const themeBtn = document.getElementById('theme');
+const themeLabel = themeBtn?.querySelector('span');
+const zoomBtn = document.getElementById('zoom');
+const dialog = document.querySelector('dialog');
+const dialogImg = dialog?.querySelector('img');
+const copyBtn = document.getElementById('copy');
+const copyLabel = copyBtn?.querySelector('span');
 
-function setTheme(theme) {
-  root.dataset.theme = theme;
-  if (themeBtn) {
-    themeBtn.textContent = theme === 'dark' ? 'light' : 'dark';
+function syncThemeLabel() {
+  const isLight = root.classList.contains('light');
+  if (themeLabel) {
+    themeLabel.textContent = isLight ? 'dark' : 'light';
   }
 }
 
-const savedTheme = localStorage.getItem('theme') || 'dark';
-setTheme(savedTheme);
+syncThemeLabel();
 
 if (themeBtn) {
   themeBtn.addEventListener('click', () => {
-    const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
-    localStorage.setItem('theme', next);
-    setTheme(next);
+    const isLight = root.classList.toggle('light');
+    localStorage.setItem('theme', isLight ? 'light' : 'dark');
+    syncThemeLabel();
   });
 }
 
-if (copyBtn) {
+if (zoomBtn && dialog && dialogImg) {
+  zoomBtn.addEventListener('click', () => {
+    const shot = zoomBtn.querySelector('img');
+    if (shot) {
+      dialogImg.src = shot.src;
+      dialog.showModal();
+    }
+  });
+
+  dialog.addEventListener('click', () => {
+    dialog.close();
+  });
+}
+
+if (copyBtn && copyLabel) {
   copyBtn.addEventListener('click', async () => {
     const email = copyBtn.dataset.email;
     if (!email) return;
     try {
       await navigator.clipboard.writeText(email);
-      copyBtn.textContent = 'copied!';
+      copyLabel.textContent = 'copied';
       setTimeout(() => {
-        copyBtn.textContent = 'copy email';
-      }, 1600);
+        copyLabel.textContent = 'copy email';
+      }, 1800);
     } catch {
-      copyBtn.textContent = 'error';
+      window.prompt('Copy email:', email);
     }
   });
 }
